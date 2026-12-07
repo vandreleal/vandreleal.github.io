@@ -1,0 +1,1 @@
+import{a as e,r as t}from"./lifecycle.Dln-V2qi.js";var n=t()?document.querySelector(`.scroll-progress`):null;n&&e(({scrollY:e,viewportHeight:t,scrollHeight:r})=>{let i=r-t,a=i>0?Math.min(1,Math.max(0,e/i)):0;n.style.setProperty(`--scroll-progress`,String(a))});

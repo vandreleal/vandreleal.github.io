@@ -1,6 +1,6 @@
 # Vandré Leal Cândido
 
-> Fullstack Engineer in Uberlândia, Brazil. Ten years on the layer between product teams and the systems they consume.
+> Senior Fullstack Engineer in Uberlândia, Brazil. Over a decade building the APIs, design systems and dashboards that product teams build on.
 
 Currently at Stream (https://getstream.io), working on dashboard architecture, design systems, and AI workflows. 10+ years of experience. Primary stack: TypeScript, React, Next.js, Astro, TanStack, OpenAPI, Tailwind.
 

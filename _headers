@@ -1,5 +1,6 @@
-# Not served by GitHub Pages. Header-only directives; the per-page CSP <meta> owns
-# script-src and style-src.
+# Not served by GitHub Pages; kept for a proxy (ADR 0008). Only what a <meta> cannot
+# carry: a second CSP is enforced alongside the per-page one, so a default-src here
+# would block its hashed inline scripts.
 
 /*
   X-Content-Type-Options: nosniff
@@ -7,7 +8,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'
+  Content-Security-Policy: frame-ancestors 'none'
 
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable

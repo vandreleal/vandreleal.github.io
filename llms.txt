@@ -8,6 +8,10 @@ This site is a portfolio and a technical blog. Thoughts on architecture, tooling
 
 ## Writing
 
+- [Cutting a Dashboard's First Load in Half](https://vandre.dev/blog/cutting-a-dashboards-first-load-in-half/) (2026-12-29, 4 min, Engineering): Route splitting took a React dashboard from 2.18 MB to 1.04 MB gzipped. The next savings came from three patterns that quietly keep code in the startup bundle.
+- [Hold the Line: Ratchets for Codebases You Can't Fix at Once](https://vandre.dev/blog/ratchets-for-codebases-you-cant-fix-at-once/) (2026-12-28, 4 min, Engineering): A codebase with 628 type errors cannot turn on a strict type check. It can stop at 628. What a ratchet does, what it does not, and how to build one.
+- [Fix It Once in the Design System](https://vandre.dev/blog/fix-it-once-in-the-design-system/) (2026-11-20, 4 min, Engineering): A shared table went from 50 ms to 0.24 ms per re-render. About 30 files use it. Where to look for slow tables, in React and in the browser.
+- [Tracking a Page Flicker to GPU Memory](https://vandre.dev/blog/tracking-a-page-flicker-to-gpu-memory/) (2026-11-18, 4 min, Engineering): Parts of a page vanish for single frames, only on some screens and never with DevTools docked. How a rounded corner can cost 760 MB of GPU memory.
 - [Rebuilding SentiNEO as a Desktop](https://vandre.dev/blog/rebuilding-sentineo-as-a-desktop/) (2026-08-01, 3 min, Engineering): Why I rebuilt an asteroid tracker from a scrolling list into a desktop of draggable windows, and why the phone version had to be a different interface.
 - [Deploying Swagger UI for Bacen's Pix API](https://vandre.dev/blog/deploying-swagger-ui-for-bacens-pix-api/) (2026-07-25, 2 min, Engineering): A pull request to the Brazilian central bank that was closed without ever being merged, and shipped anyway. Rendering an OpenAPI spec as docs, from CI.
 - [What My Thesis Assumed About Hardware](https://vandre.dev/blog/what-my-thesis-assumed-about-hardware/) (2026-07-24, 3 min, Engineering): Five years on from my paper about coordinating jobs across weak devices. The hardware assumption aged badly. The reliability assumption did not age at all.
